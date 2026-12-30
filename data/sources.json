@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "sources": [
     {
       "name": "osm",
@@ -10,7 +10,7 @@
     {
       "name": "seed",
       "type": "static",
-      "records": 2861
+      "records": 2875
     }
   ],
   "recordCount": 2875
