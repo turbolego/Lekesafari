@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "sources": [
     {
       "name": "osm",
       "type": "live",
       "mirror": "https://overpass-api.de/api/interpreter",
-      "records": 2847
+      "records": 2846
     },
     {
       "name": "seed",
